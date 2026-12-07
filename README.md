@@ -12,15 +12,16 @@ Vai su **[Releases](../../releases/latest)** e scarica **OPTCGSimItalia-Setup.ex
 Requisiti: Windows 10 o 11 e una connessione a internet (per le immagini delle carte e il meta dei tornei).
 
 ## ✨ Cosa fa
-- **Cerca carte** per nome, colore, counter e testo, con la spiegazione dell'effetto **in italiano**.
+- **Cerca carte** per nome, colore, counter e testo, con la spiegazione dell'effetto **in italiano**, anche di un mazzo intero.
 - **Collezione**: inserimento rapido, statistiche e backup automatico (una copia al giorno, ultime 7).
 - **Mazzi**: editor a griglia, controllo carte bandite, **PDF** con carte e quantità, stima del costo.
 - **Simulatore**: trova da solo OPTCGSim e mostra i tuoi mazzi e le tue partite (vittorie, sconfitte, contro chi hai giocato).
 - **Mazzi dai tornei**: i mazzi dei tornei online per ogni leader.
+- **Personalizza sim**: alt art delle carte, sfondi, tappetino, retro e DON, con temi pronti da applicare e condividere.
 - **Aggiornamenti** direttamente dal programma, senza perdere la collezione.
 
 ## 🔒 Privacy
-Nessun account, nessuna pubblicità, nessuna statistica d'uso. Collezione, partite e impostazioni restano **sul tuo PC**. L'app scarica da internet solo i dati pubblici di cui ha bisogno (carte, bannati, tornei). I dettagli sono nella pagina *Termini e privacy* dell'app.
+Nessun account, nessuna pubblicità, nessuna statistica d'uso. Collezione, partite e impostazioni restano **sul tuo PC**. L'app scarica da internet solo i dati pubblici di cui ha bisogno (carte, bannati, tornei) e, se premi il pulsante, le versioni alternative delle carte. Scrive nella cartella di OPTCGSim solo quando salvi un mazzo o usi *Personalizza sim*. I dettagli sono nella pagina *Termini e privacy* dell'app.
 
 ## ❓ Problemi?
 Scrivi a **optcgsimitalia@gmail.com** (se puoi, allega il file `community.log` che trovi aprendo il launcher e premendo *Apri il log*).
